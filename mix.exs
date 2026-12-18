@@ -1,7 +1,7 @@
 defmodule Stephen.MixProject do
   use Mix.Project
 
-  @version "2.0.0"
+  @version "2.0.1"
   @source_url "https://github.com/georgeguimaraes/stephen"
 
   def project do
