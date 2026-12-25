@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.1](https://github.com/georgeguimaraes/stephen/compare/v2.0.0...v2.0.1) (2026-12-25)
+
+
+### Miscellaneous
+
+* **deps:** bump amannn/action-semantic-pull-request ([#33](https://github.com/georgeguimaraes/stephen/issues/33)) ([3b272a9](https://github.com/georgeguimaraes/stephen/commit/3b272a9b8d103a16bc7c2a37ceb26df3a1b07d35))
+* **deps:** bump georgeguimaraes/workflows/.github/workflows/on-release-published.yml ([#36](https://github.com/georgeguimaraes/stephen/issues/36)) ([169ad73](https://github.com/georgeguimaraes/stephen/commit/169ad73b8c04f2cf53b0ad1eabe5f908b9079752))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#39](https://github.com/georgeguimaraes/stephen/issues/39)) ([1ae1a3a](https://github.com/georgeguimaraes/stephen/commit/1ae1a3a425ba30dbfb8cbd5f2498e0c172fe061a))
+* **deps:** Update dependencies and build XLA with Clang ([51c0236](https://github.com/georgeguimaraes/stephen/commit/51c0236828fa5ff6656affbebe96cac901f3fe14))
+
 ## [2.0.0](https://github.com/georgeguimaraes/stephen/compare/v1.0.2...v2.0.0) (2026-11-25)
 
 
